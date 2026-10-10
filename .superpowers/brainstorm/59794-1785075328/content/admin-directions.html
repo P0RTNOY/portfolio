@@ -1,0 +1,104 @@
+<h2>Choose the editing model for Portfolio Admin</h2>
+<p class="subtitle">All four content areas matter equally, so the main decision is how editing, previewing, and publishing should work together.</p>
+
+<div class="cards">
+  <div class="card" data-choice="traditional-cms" onclick="toggleSelect(this)">
+    <div class="card-image" style="padding:16px;background:#f8fafc">
+      <div style="display:grid;grid-template-columns:92px 1fr;min-height:190px;border:1px solid #dbe3ee;border-radius:12px;overflow:hidden;background:white">
+        <div style="padding:14px 10px;background:#0f172a;color:#94a3b8;font-size:9px;line-height:2.5">
+          <strong style="color:white">Admin</strong><br>Projects<br>Skills<br>Courses<br>CV
+        </div>
+        <div style="padding:14px">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+            <strong style="font-size:11px">Projects</strong><span style="padding:5px 8px;border-radius:6px;background:#0f172a;color:white;font-size:8px">Add new</span>
+          </div>
+          <div style="height:18px;border-radius:5px;background:#eef2f7;margin-bottom:6px"></div>
+          <div style="height:18px;border-radius:5px;background:#eef2f7;margin-bottom:6px"></div>
+          <div style="height:18px;border-radius:5px;background:#eef2f7"></div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>A · Traditional CMS</h3>
+      <p>Tables and separate forms for every content type. Familiar and efficient, but still feels like database administration.</p>
+    </div>
+  </div>
+
+  <div class="card selected" data-choice="portfolio-studio" onclick="toggleSelect(this)" style="border-color:#14b8a6">
+    <div class="card-image" style="padding:16px;background:linear-gradient(145deg,#07111f,#102338)">
+      <div style="display:grid;grid-template-columns:82px 1fr 108px;min-height:190px;border:1px solid rgba(255,255,255,.12);border-radius:12px;overflow:hidden;background:#0b1625;color:white">
+        <div style="padding:14px 9px;border-right:1px solid rgba(255,255,255,.1);font-size:8px;line-height:2.7;color:#91a1b6">
+          <strong style="color:#5eead4">OP Studio</strong><br>Overview<br>Projects<br>Skills<br>Courses<br>CV
+        </div>
+        <div style="padding:13px">
+          <div style="font-size:8px;color:#5eead4;margin-bottom:4px">GOOD EVENING, OMER</div>
+          <strong style="font-size:12px">Your portfolio is live</strong>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:12px">
+            <div style="padding:8px;border-radius:7px;background:#132438;font-size:8px"><b>Projects</b><br><span style="color:#8fa2b8">6 published</span></div>
+            <div style="padding:8px;border-radius:7px;background:#132438;font-size:8px"><b>Skills</b><br><span style="color:#8fa2b8">18 active</span></div>
+            <div style="padding:8px;border-radius:7px;background:#132438;font-size:8px"><b>Courses</b><br><span style="color:#8fa2b8">4 completed</span></div>
+            <div style="padding:8px;border-radius:7px;background:#132438;font-size:8px"><b>CV</b><br><span style="color:#8fa2b8">Updated 2d ago</span></div>
+          </div>
+          <div style="margin-top:9px;padding:7px;border-radius:7px;background:#14b8a6;color:#042f2e;font-size:8px;font-weight:700">＋ Quick update</div>
+        </div>
+        <div style="padding:11px;background:#f8fafc;color:#0f172a">
+          <div style="font-size:8px;font-weight:700;margin-bottom:8px">Live preview</div>
+          <div style="height:34px;border-radius:6px;background:linear-gradient(135deg,#dbeafe,#ccfbf1);margin-bottom:7px"></div>
+          <div style="height:5px;width:70%;background:#334155;border-radius:9px;margin-bottom:5px"></div>
+          <div style="height:4px;background:#cbd5e1;border-radius:9px;margin-bottom:4px"></div>
+          <div style="height:4px;width:85%;background:#cbd5e1;border-radius:9px"></div>
+          <div style="margin-top:13px;padding:6px;border:1px solid #cbd5e1;border-radius:6px;text-align:center;font-size:7px">Open full preview ↗</div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>B · Portfolio Studio — Recommended</h3>
+      <p>A calm command center with quick updates, drafts, publishing status, and a persistent live preview. Designed around maintaining your public story.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="inline-editor" onclick="toggleSelect(this)">
+    <div class="card-image" style="padding:16px;background:#ede9fe">
+      <div style="min-height:190px;border:1px solid #d8b4fe;border-radius:12px;overflow:hidden;background:white">
+        <div style="display:flex;justify-content:space-between;padding:9px 12px;background:#18122b;color:white;font-size:8px">
+          <span>Edit mode</span><span style="color:#c4b5fd">Save draft · Publish</span>
+        </div>
+        <div style="padding:17px">
+          <div style="font-size:8px;color:#7c3aed">SOFTWARE ENGINEER</div>
+          <div style="margin-top:5px;font-size:15px;font-weight:800;outline:2px solid #a78bfa;border-radius:4px;padding:3px">Building useful digital products.</div>
+          <div style="margin-top:9px;height:5px;background:#d1d5db;border-radius:9px"></div>
+          <div style="margin-top:5px;height:5px;width:76%;background:#d1d5db;border-radius:9px"></div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:14px">
+            <div style="height:39px;border:2px dashed #c4b5fd;border-radius:7px"></div>
+            <div style="height:39px;border:2px dashed #c4b5fd;border-radius:7px"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>C · Inline Website Editor</h3>
+      <p>Edit text directly on a preview of the public site. Visually intuitive, but complex content and mobile editing become harder to manage reliably.</p>
+    </div>
+  </div>
+</div>
+
+<div class="pros-cons" style="margin-top:24px">
+  <div class="pros">
+    <h4>Why Portfolio Studio wins</h4>
+    <ul>
+      <li>Every content type is equally easy to reach.</li>
+      <li>You always know what is live, drafted, or outdated.</li>
+      <li>Preview stays visible without sacrificing structured forms.</li>
+      <li>It scales cleanly from desktop to mobile.</li>
+    </ul>
+  </div>
+  <div class="cons">
+    <h4>Important restraint</h4>
+    <ul>
+      <li>No unnecessary analytics dashboard.</li>
+      <li>No complicated page builder.</li>
+      <li>No AI replacing your voice—only optional drafting help.</li>
+      <li>No accidental publishing while editing.</li>
+    </ul>
+  </div>
+</div>
